@@ -1,0 +1,22 @@
+# First deploy create2 via scripts/test.sh (using: 0x3011d1163eee4512e5e36a558b72220d86bd7fd6)
+# ON both networks
+
+# then deploy the scripts also using 0x3011d1163eee4512e5e36a558b72220d86bd7fd6
+# Deploy to BOTH networks
+
+
+# Source
+# entrypoint: 0xDF0CDa100E71C1295476B80f4bEa713D89C32691
+# Source account: 0x89A4709eA55AC6dd5933b35Dd1881c924e47baA2
+# paymaster 0xC9b14499B34c79e7E7c8d9De15Ce91B4D1E77e9C
+# receiver account factory: 0x1b15E1f3c16BCc422314e13a9833339DE667216c
+# simple NFT: 0x86F9dFfe332BA023992E10D7cCffAAb60Ce08642
+
+# Remote
+# entrypoint: 0xDF0CDa100E71C1295476B80f4bEa713D89C32691
+# source account: 0x89A4709eA55AC6dd5933b35Dd1881c924e47baA2
+# paymaster: 0xDBfD5A731b744Aad08a4238387910B9ca7BddcB0
+# # new: 0x40ed70bFAC8AE48CBE838D978EA3312C31Fe5996
+# remote account factory: 0x1b15E1f3c16BCc422314e13a9833339DE667216c
+# NFT: 0x86F9dFfe332BA023992E10D7cCffAAb60Ce08642
+# Remote account: 0x3c28fe77f916c7f72394aa0328e18fb9220c5880
